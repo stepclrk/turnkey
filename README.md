@@ -84,4 +84,10 @@ errors; it does not show the difficulty is right.
 
 - Difficulty has not been tuned by people playing it.
 - Level 6-2 has one portal pair instead of two (not enough dead ends).
-- No licence has been chosen.
+
+## Licence
+
+Copyright © 2026 stepclrk. All rights reserved.
+
+No open licence is granted. You may view the code here, but you may not copy, modify or
+distribute it without permission. This may change later.
