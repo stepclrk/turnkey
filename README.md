@@ -3,9 +3,6 @@
 A maze game for phone and desktop browsers. You are a wizard turned into a key: take a
 colour, open the doors of that colour, avoid the ghosts and find the exit. Six worlds, 60 levels.
 
-It began as a homage to *Bewitched* (Imagine Software, VIC-20, 1983). The mechanics come from
-that game; the code, graphics and levels are new.
-
 ## Play
 
 The whole game is `index.html`. Open it in a browser, or serve the folder:
